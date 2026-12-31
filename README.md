@@ -1,12 +1,10 @@
-# Awesome-Cloud-Cost-Usage-Management
+# Awesome Cloud Cost & Usage Management (FinOps)
 
-# Top Cloud Cost & Usage Management Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on FinOps, Multi-Cloud Spend Visibility, Kubernetes Cost Allocation & Automated Cloud Optimization*  
+**Curated List of Top Cloud Cost Optimization SaaS Platforms & Open-Source FinOps Tools**  
+*Focused on Multi-Cloud Spend Visibility, Kubernetes Cost Allocation, AWS/Azure/GCP Billing Analytics & Automated Cloud Cost Optimization*  
 **Last updated: December 2026**
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Cloud Cost & Usage Management (FinOps)**. These tools monitor, allocate, forecast, and optimize cloud infrastructure spend across AWS, Azure, GCP, Kubernetes clusters, and SaaS platforms using billing data, usage telemetry, spot instance automation, and rightsizing policies.
+This repository tracks the best **enterprise SaaS FinOps platforms** and **open-source cloud cost management projects** on GitHub. These tools monitor, allocate, forecast, and optimize cloud infrastructure spend across AWS, Microsoft Azure, Google Cloud (GCP), Kubernetes clusters, and AI/GPU workloads using billing exports (CUR/FOCUS), usage telemetry, spot instance automation, and automated rightsizing policies.
 
 **Examples** include Elastic Pricing and Cost Management, CloudHealth, Cloudability, Vantage, Kubecost, Finout, Harness Cloud Cost Management, Ternary, Cast AI, and Spot by NetApp (the category leaders). 
 
