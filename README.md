@@ -2,6 +2,12 @@
 
 # Awesome Cloud Cost & Usage Management (FinOps)
 
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
 **Curated List of Top Cloud Cost Optimization SaaS Platforms & Open-Source FinOps Tools**  
 *Focused on Multi-Cloud Spend Visibility, Kubernetes Cost Allocation, AWS/Azure/GCP Billing Analytics & Automated Cloud Cost Optimization*  
 **Last updated: December 2026**
