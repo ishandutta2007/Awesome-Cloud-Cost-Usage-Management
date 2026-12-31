@@ -14,17 +14,18 @@ This repository tracks the best **enterprise SaaS FinOps platforms** and **open-
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📋 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B+**, growing rapidly as multi-cloud, Kubernetes, and AI/GPU workloads drive enterprise demand for granular spend visibility and automated optimization. The sector is **moderately fragmented**, with hyperscaler-native tools and large enterprise suites (IBM Apptio/Kubecost, Broadcom CloudHealth) competing alongside specialized, high-growth cloud-native FinOps platforms (Vantage, Finout, Cast AI) rather than a single winner-take-all monopoly.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -39,7 +40,7 @@ The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B
 | **[Vantage](https://vantage.sh)** | Modern cloud cost transparency and FinOps platform supporting multi-cloud, Kubernetes, Snowflake, and Datadog spend tracking with automated savings recommendations. | Starts at $30/mo (Pro, up to $7.5K/mo spend) | Free forever up to $2,500/mo tracked spend, 3 users, 6-mo retention | ~$100M+ est. valuation |
 | **[Ternary](https://ternary.app)** | Multi-cloud FinOps platform built for finance and engineering teams to manage budgets, forecast cloud spend, and operationalize cost optimization workflows. | Starts at ~$1,000/mo (spend-tiered annual contract) | Interactive sandbox & up to 60-day guided trial | ~$50M+ est. valuation |
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Open-source cloud security and governance tool featuring extensive compliance and hygiene checks that help identify unused, exposed, or misconfigured cloud assets.
@@ -101,7 +102,7 @@ The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B
 - **[FOCUS (FinOps Open Cost and Usage Specification)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec)** [![GitHub stars](https://img.shields.io/github/stars/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec?style=social&color=white)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/stargazers)  
   Open-source technical specification backed by the FinOps Foundation defining a unified, vendor-neutral schema for cloud billing and usage datasets.
 
-### Additional Strong Open-Source Options
+### 🌟 Additional Strong Open-Source Options
 
 - **[Kube-downscaler](https://codeberg.org/hjacobs/kube-downscaler)** for automatically scaling down Kubernetes deployments, statefulsets, and horizontal pod autoscalers during non-working hours.
 - **Grafana FinOps & OpenCost Dashboards** for building open-source multi-cloud billing visualizations and budget threshold alerts.
@@ -109,7 +110,7 @@ The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B
 
 **Frameworks for building custom systems**: Combine **OpenCost** and **Infracost** with **Cloud Custodian** (automated waste cleanup), **Karpenter** (dynamic node consolidation), and **Prometheus + Grafana** (FOCUS billing dashboards) for an end-to-end open-source FinOps stack.
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -118,7 +119,7 @@ The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Automated resource cleanup and downscaling tools (such as Cloud Custodian or AWS Nuke) can permanently delete live workloads or data if misconfigured; always run dry-run simulations and enforce strict tag exclusions before enabling automated deletion.
