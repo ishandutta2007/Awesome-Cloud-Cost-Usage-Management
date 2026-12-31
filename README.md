@@ -20,6 +20,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 - [How to Contribute](#how-to-contribute)
 - [Disclaimer](#disclaimer)
 
+## Sector Overview & Market Dynamics
+
+The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B+**, growing rapidly as multi-cloud, Kubernetes, and AI/GPU workloads drive enterprise demand for granular spend visibility and automated optimization. The sector is **moderately fragmented**, with hyperscaler-native tools and large enterprise suites (IBM Apptio/Kubecost, Broadcom CloudHealth) competing alongside specialized, high-growth cloud-native FinOps platforms (Vantage, Finout, Cast AI) rather than a single winner-take-all monopoly.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
