@@ -133,6 +133,18 @@ Star the repo if you find it useful!
 
 ---
 
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-Cost-Usage-Management&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-Cost-Usage-Management&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud Cost & Usage Management**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** the repository with your FinOps, SRE, and platform engineering peers.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
 **Made for FinOps practitioners, SREs, platform engineers, and open-source developers.**  
 Let's make cloud cost and usage management more open, transparent, and efficient.
 
