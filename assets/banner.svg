@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Cloud Cost and Usage Management Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="50%" stop-color="#0D1628"/>
+      <stop offset="100%" stop-color="#0A192F"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="50%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="220" r="210" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="220;180;220" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Background Cost Optimization Chart (Right Side) -->
+  <g opacity="0.45">
+    <path d="M 680 260 L 740 230 L 810 245 L 880 190 L 950 205 L 1020 140 L 1090 155 L 1160 95 L 1160 280 L 680 280 Z" fill="url(#chartFill)"/>
+    <path d="M 680 260 L 740 230 L 810 245 L 880 190 L 950 205 L 1020 140 L 1090 155 L 1160 95" fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="600" stroke-dashoffset="0">
+      <animate attributeName="stroke-dashoffset" values="600;0" dur="2.5s" fill="freeze"/>
+    </path>
+    <circle cx="1020" cy="140" r="5" fill="#10B981">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1160" cy="95" r="5" fill="#06B6D4">
+      <animate attributeName="r" values="4;7;4" dur="2.4s" begin="0.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Typography (Cleanly on Top) -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <rect x="64" y="54" width="138" height="28" rx="14" fill="#10B981" fill-opacity="0.14" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="133" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#34D399" letter-spacing="1.2">FINOPS &amp; CLOUD</text>
+
+    <text x="64" y="132" font-size="40" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Cloud Cost &amp; Usage Management
+    </text>
+    <text x="64" y="172" font-size="19" font-weight="400" fill="#94A3B8">
+      Curated SaaS Platforms &amp; Open-Source FinOps Tools for Multi-Cloud &amp; Kubernetes
+    </text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(64, 214)">
+      <rect x="0" y="0" width="142" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="71" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#E2E8F0">Multi-Cloud FinOps</text>
+
+      <rect x="156" y="0" width="166" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="239" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#E2E8F0">Kubernetes Cost</text>
+
+      <rect x="336" y="0" width="160" height="32" rx="8" fill="#0F172A" stroke="#1E293B" stroke-width="1.2"/>
+      <text x="416" y="21" text-anchor="middle" font-size="13" font-weight="600" fill="#E2E8F0">FOCUS &amp; OpenCost</text>
+    </g>
+  </g>
+</svg>

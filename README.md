@@ -1,3 +1,5 @@
+![Awesome Cloud Cost & Usage Management Banner](assets/banner.svg)
+
 # Awesome Cloud Cost & Usage Management (FinOps)
 
 **Curated List of Top Cloud Cost Optimization SaaS Platforms & Open-Source FinOps Tools**  
