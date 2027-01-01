@@ -48,64 +48,64 @@ The global Cloud Cost Management and FinOps market is estimated at **$12B–$18B
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub_Stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
   Open-source cloud security and governance tool featuring extensive compliance and hygiene checks that help identify unused, exposed, or misconfigured cloud assets.
 
-- **[Infracost](https://github.com/infracost/infracost)** [![GitHub stars](https://img.shields.io/github/stars/infracost/infracost?style=social&color=white)](https://github.com/infracost/infracost/stargazers)  
+- **[Infracost](https://github.com/infracost/infracost)** [![GitHub_Stars](https://img.shields.io/github/stars/infracost/infracost?style=social&color=white)](https://github.com/infracost/infracost/stargazers)  
   Open-source cloud cost estimation tool for Terraform and OpenTofu that displays infrastructure cost diffs directly inside pull requests before deployment.
 
-- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com/kedacore/keda)** [![GitHub stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
+- **[KEDA (Kubernetes Event-driven Autoscaling)](https://github.com/kedacore/keda)** [![GitHub_Stars](https://img.shields.io/github/stars/kedacore/keda?style=social&color=white)](https://github.com/kedacore/keda/stargazers)  
   CNCF-graduated Kubernetes event-driven autoscaler that scales workloads down to zero based on event queue depth to minimize idle compute spend.
 
-- **[VPA (Vertical Pod Autoscaler)](https://github.com/kubernetes/autoscaler)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes/autoscaler?style=social&color=white)](https://github.com/kubernetes/autoscaler/stargazers)  
+- **[VPA (Vertical Pod Autoscaler)](https://github.com/kubernetes/autoscaler)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes/autoscaler?style=social&color=white)](https://github.com/kubernetes/autoscaler/stargazers)  
   Official open-source Kubernetes autoscaling component that automatically adjusts pod CPU and memory requests based on historical usage to reduce cluster waste.
 
-- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
+- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub_Stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Open-source SQL query engine for cloud APIs enabling teams to audit multi-cloud resource utilization, unattached volumes, and cost-allocation tags using standard SQL.
 
-- **[Karpenter](https://github.com/aws/karpenter-provider-aws)** [![GitHub stars](https://img.shields.io/github/stars/aws/karpenter-provider-aws?style=social&color=white)](https://github.com/aws/karpenter-provider-aws/stargazers)  
+- **[Karpenter](https://github.com/aws/karpenter-provider-aws)** [![GitHub_Stars](https://img.shields.io/github/stars/aws/karpenter-provider-aws?style=social&color=white)](https://github.com/aws/karpenter-provider-aws/stargazers)  
   High-performance open-source Kubernetes node autoscaler that dynamically provisions right-sized, cost-effective compute instances and consolidates underutilized nodes.
 
-- **[OpenCost](https://github.com/opencost/opencost)** [![GitHub stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers)  
+- **[OpenCost](https://github.com/opencost/opencost)** [![GitHub_Stars](https://img.shields.io/github/stars/opencost/opencost?style=social&color=white)](https://github.com/opencost/opencost/stargazers)  
   CNCF-incubating open-source cost monitoring tool for Kubernetes and cloud infrastructure providing real-time cost allocation by namespace, pod, and label.
 
-- **[CloudMapper](https://github.com/duo-labs/cloudmapper)** [![GitHub stars](https://img.shields.io/github/stars/duo-labs/cloudmapper?style=social&color=white)](https://github.com/duo-labs/cloudmapper/stargazers)  
+- **[CloudMapper](https://github.com/duo-labs/cloudmapper)** [![GitHub_Stars](https://img.shields.io/github/stars/duo-labs/cloudmapper?style=social&color=white)](https://github.com/duo-labs/cloudmapper/stargazers)  
   Open-source AWS auditing tool for analyzing account configurations, identifying unused services, and visualizing infrastructure footprints.
 
-- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
+- **[Cloud Custodian](https://github.com/cloud-custodian/cloud-custodian)** [![GitHub_Stars](https://img.shields.io/github/stars/cloud-custodian/cloud-custodian?style=social&color=white)](https://github.com/cloud-custodian/cloud-custodian/stargazers)  
   CNCF open-source rules engine for cloud security, cost optimization, and governance that automatically detects and terminates idle or off-hours cloud resources.
 
-- **[Cartography](https://github.com/cartography-cncf/cartography)** [![GitHub stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
+- **[Cartography](https://github.com/cartography-cncf/cartography)** [![GitHub_Stars](https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white)](https://github.com/cartography-cncf/cartography/stargazers)  
   CNCF open-source infrastructure asset graph tool that maps relationships across cloud accounts and services to uncover orphaned resources and ownership gaps.
 
-- **[Komiser](https://github.com/tailwarden/komiser)** [![GitHub stars](https://img.shields.io/github/stars/tailwarden/komiser?style=social&color=white)](https://github.com/tailwarden/komiser/stargazers)  
+- **[Komiser](https://github.com/tailwarden/komiser)** [![GitHub_Stars](https://img.shields.io/github/stars/tailwarden/komiser?style=social&color=white)](https://github.com/tailwarden/komiser/stargazers)  
   Cloud-agnostic open-source resource manager and cost governance tool offering unified multi-cloud asset inventory, spend tracking, and custom policy alerts.
 
-- **[Goldilocks](https://github.com/FairwindsOps/goldilocks)** [![GitHub stars](https://img.shields.io/github/stars/FairwindsOps/goldilocks?style=social&color=white)](https://github.com/FairwindsOps/goldilocks/stargazers)  
+- **[Goldilocks](https://github.com/FairwindsOps/goldilocks)** [![GitHub_Stars](https://img.shields.io/github/stars/FairwindsOps/goldilocks?style=social&color=white)](https://github.com/FairwindsOps/goldilocks/stargazers)  
   Open-source Kubernetes utility by Fairwinds that uses Vertical Pod Autoscaler recommendations to identify over-provisioned CPU and memory requests.
 
-- **[Cloud-Nuke](https://github.com/gruntwork-io/cloud-nuke)** [![GitHub stars](https://img.shields.io/github/stars/gruntwork-io/cloud-nuke?style=social&color=white)](https://github.com/gruntwork-io/cloud-nuke/stargazers)  
+- **[Cloud-Nuke](https://github.com/gruntwork-io/cloud-nuke)** [![GitHub_Stars](https://img.shields.io/github/stars/gruntwork-io/cloud-nuke?style=social&color=white)](https://github.com/gruntwork-io/cloud-nuke/stargazers)  
   Open-source CLI tool by Gruntwork for cleaning up orphaned and unused cloud resources across AWS and GCP to eliminate lingering sandbox and test spend.
 
-- **[OptScale](https://github.com/hystax/optscale)** [![GitHub stars](https://img.shields.io/github/stars/hystax/optscale?style=social&color=white)](https://github.com/hystax/optscale/stargazers)  
+- **[OptScale](https://github.com/hystax/optscale)** [![GitHub_Stars](https://img.shields.io/github/stars/hystax/optscale?style=social&color=white)](https://github.com/hystax/optscale/stargazers)  
   Enterprise-grade open-source FinOps and multi-cloud cost optimization platform featuring resource rightsizing, anomaly detection, and ML/AI workload cost tracking.
 
-- **[Kepler (Kubernetes Efficient Power Level Exporter)](https://github.com/sustainable-computing-io/kepler)** [![GitHub stars](https://img.shields.io/github/stars/sustainable-computing-io/kepler?style=social&color=white)](https://github.com/sustainable-computing-io/kepler/stargazers)  
+- **[Kepler (Kubernetes Efficient Power Level Exporter)](https://github.com/sustainable-computing-io/kepler)** [![GitHub_Stars](https://img.shields.io/github/stars/sustainable-computing-io/kepler?style=social&color=white)](https://github.com/sustainable-computing-io/kepler/stargazers)  
   CNCF sandbox open-source project exporting container energy consumption metrics to help correlate Kubernetes workload power usage with cloud cost and sustainability.
 
-- **[AWS Nuke](https://github.com/ekristen/aws-nuke)** [![GitHub stars](https://img.shields.io/github/stars/ekristen/aws-nuke?style=social&color=white)](https://github.com/ekristen/aws-nuke/stargazers)  
+- **[AWS Nuke](https://github.com/ekristen/aws-nuke)** [![GitHub_Stars](https://img.shields.io/github/stars/ekristen/aws-nuke?style=social&color=white)](https://github.com/ekristen/aws-nuke/stargazers)  
   Open-source utility designed to safely remove all non-essential resources from AWS accounts based on granular filters to prevent runaway development costs.
 
-- **[Kube-green](https://github.com/kube-green/kube-green)** [![GitHub stars](https://img.shields.io/github/stars/kube-green/kube-green?style=social&color=white)](https://github.com/kube-green/kube-green/stargazers)  
+- **[Kube-green](https://github.com/kube-green/kube-green)** [![GitHub_Stars](https://img.shields.io/github/stars/kube-green/kube-green?style=social&color=white)](https://github.com/kube-green/kube-green/stargazers)  
   Lightweight open-source Kubernetes operator that automatically scales down non-production deployments and cronjobs during nights and weekends to save compute costs.
 
-- **[Terratag](https://github.com/env0/terratag)** [![GitHub stars](https://img.shields.io/github/stars/env0/terratag?style=social&color=white)](https://github.com/env0/terratag/stargazers)  
+- **[Terratag](https://github.com/env0/terratag)** [![GitHub_Stars](https://img.shields.io/github/stars/env0/terratag?style=social&color=white)](https://github.com/env0/terratag/stargazers)  
   Open-source CLI tool that automatically applies consistent cost-allocation tags and labels across AWS, Azure, and GCP resources managed via Terraform.
 
-- **[Kubecost Cost-Model](https://github.com/kubecost/cost-analyzer-helm-chart)** [![GitHub stars](https://img.shields.io/github/stars/kubecost/cost-analyzer-helm-chart?style=social&color=white)](https://github.com/kubecost/cost-analyzer-helm-chart/stargazers)  
+- **[Kubecost Cost-Model](https://github.com/kubecost/cost-analyzer-helm-chart)** [![GitHub_Stars](https://img.shields.io/github/stars/kubecost/cost-analyzer-helm-chart?style=social&color=white)](https://github.com/kubecost/cost-analyzer-helm-chart/stargazers)  
   Open-source Prometheus-backed Kubernetes cost allocation APIs, Helm charts, and custom pricing integrations.
 
-- **[FOCUS (FinOps Open Cost and Usage Specification)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec)** [![GitHub stars](https://img.shields.io/github/stars/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec?style=social&color=white)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/stargazers)  
+- **[FOCUS (FinOps Open Cost and Usage Specification)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec)** [![GitHub_Stars](https://img.shields.io/github/stars/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec?style=social&color=white)](https://github.com/FinOps-Open-Cost-and-Usage-Spec/FOCUS_Spec/stargazers)  
   Open-source technical specification backed by the FinOps Foundation defining a unified, vendor-neutral schema for cloud billing and usage datasets.
 
 ### 🌟 Additional Strong Open-Source Options
